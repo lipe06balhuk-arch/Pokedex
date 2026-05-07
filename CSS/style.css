@@ -1,0 +1,67 @@
+/* Reset básico para limpar margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Estilização do container principal (ul) */
+#poke-list {
+    display: flex;
+    flex-wrap: wrap; /* Faz os itens pularem para a linha de baixo */
+    justify-content: center;
+    gap: 20px; /* Espaço entre os cartões */
+    list-style: none;
+}
+
+/* Estilização de cada cartão (li) */
+#poke-list li {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s; /* Efeito de animação ao passar o mouse */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#poke-list li:hover {
+    transform: translateY(-5px); /* Cartão sobe um pouco no hover */
+}
+
+/* Estilização da imagem */
+#poke-list img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Estilização do ID (#001, #025, etc) */
+.poke-id {
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Estilização do Nome */
+.poke-name {
+    color: #333;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-transform: capitalize; /* Deixa a primeira letra maiúscula */
+    margin-top: 5px;
+}
